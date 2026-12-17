@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-kr@5.1.1/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-kr@5.1.1/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-kr@5.1.1/900.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/gowun-batang@5.1.1/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/gowun-batang@5.1.1/700.css">
+<style>
+:root{
+  --cream:#F7F0E6; --kraft:#EADCC6; --kraft2:#DCC7A8; --bean:#3A2A20; --brown:#6B4E3A;
+  --muted:#8A7462; --accent:#C2603A; --white:#FFFDF9;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{word-break:keep-all;background:#999;font-family:'Noto Sans KR',sans-serif;color:var(--bean)}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--cream);margin:0 0 20px}
+.pad{position:absolute;inset:120px 120px 150px}
+/* 이어지는 커피 물줄기 라인 */
+.flow{position:absolute;left:0;right:0;bottom:150px;height:6px;
+  background:repeating-linear-gradient(90deg,var(--kraft2) 0 26px,transparent 26px 44px)}
+.foot{position:absolute;left:120px;right:120px;bottom:64px;display:flex;justify-content:space-between;
+  font-size:30px;color:var(--muted);font-weight:700;letter-spacing:.5px}
+.next{position:absolute;right:0;top:50%;transform:translateY(-50%);width:84px;height:168px;
+  background:var(--accent);border-radius:84px 0 0 84px;display:flex;align-items:center;justify-content:center}
+.next svg{width:40px;height:40px;margin-left:10px}
+.tag{display:inline-block;font-size:30px;font-weight:700;color:var(--accent);
+  border:3px solid var(--accent);border-radius:40px;padding:8px 26px}
+h1{font-weight:900;font-size:104px;line-height:1.18;letter-spacing:-3px}
+h2{font-weight:900;font-size:76px;line-height:1.22;letter-spacing:-2px}
+.em{color:var(--accent)}
+.lead{font-size:38px;line-height:1.5;color:var(--brown);margin-top:28px}
+.q{font-family:'Gowun Batang',serif;font-size:var(--qs,38px);line-height:1.55;color:var(--bean)}
+.who{font-size:28px;color:var(--muted);margin-top:14px;font-weight:700}
+.card{background:var(--white);border-radius:36px;padding:34px 44px;box-shadow:0 10px 0 var(--kraft)}
+</style></head><body>
+
+<!-- 1. 표지 -->
+<section class="s" id="s1" style="background:linear-gradient(180deg,var(--cream) 0 58%,var(--kraft) 58%)">
+  <div class="pad">
+    <span class="tag">연말 감사 · 직장 동료 · 부모님 선물</span>
+    <h1 style="margin-top:48px">커피선물세트<br><span class="em">실패 없이</span> 고르기</h1>
+    <p class="lead">원두 · 개수 · 카페인<br>세 가지만 보시면 쉬워요</p>
+  </div>
+  <!-- 대표 컷: 선물상자 + 드립백 -->
+  <svg style="position:absolute;left:170px;bottom:150px" width="740" height="520" viewBox="0 0 740 520">
+    <ellipse cx="370" cy="505" rx="340" ry="16" fill="#C9B08E" opacity=".6"/>
+    <!-- 김 -->
+    <path d="M300 40 q-24 30 0 60 t0 60" stroke="#B89D7C" stroke-width="7" fill="none" stroke-linecap="round" opacity=".7"/>
+    <path d="M440 20 q-24 30 0 60 t0 60" stroke="#B89D7C" stroke-width="7" fill="none" stroke-linecap="round" opacity=".7"/>
+    <!-- 드립백 4개 -->
+    <g>
+      <rect x="150" y="150" width="120" height="170" rx="10" fill="#F2E4CF" stroke="#3A2A20" stroke-width="5"/>
+      <rect x="275" y="125" width="120" height="195" rx="10" fill="#C2603A" stroke="#3A2A20" stroke-width="5"/>
+      <rect x="400" y="140" width="120" height="180" rx="10" fill="#FFFDF9" stroke="#3A2A20" stroke-width="5"/>
+      <rect x="525" y="160" width="100" height="160" rx="10" fill="#8A6A4F" stroke="#3A2A20" stroke-width="5"/>
+      <circle cx="210" cy="215" r="26" fill="none" stroke="#3A2A20" stroke-width="5"/>
+      <circle cx="335" cy="200" r="26" fill="none" stroke="#FFFDF9" stroke-width="5"/>
+      <circle cx="460" cy="210" r="26" fill="none" stroke="#C2603A" stroke-width="5"/>
+      <circle cx="575" cy="225" r="22" fill="none" stroke="#F2E4CF" stroke-width="5"/>
+    </g>
+    <!-- 상자 -->
+    <rect x="100" y="280" width="540" height="220" rx="14" fill="#E2CBA8" stroke="#3A2A20" stroke-width="6"/>
+    <rect x="80" y="262" width="580" height="48" rx="10" fill="#EAD7B8" stroke="#3A2A20" stroke-width="6"/>
+    <rect x="345" y="262" width="50" height="238" fill="#C2603A" stroke="#3A2A20" stroke-width="6"/>
+    <path d="M370 262 q-90 -70 -110 -10 q30 30 110 10 z M370 262 q90 -70 110 -10 q-30 30 -110 10 z" fill="#C2603A" stroke="#3A2A20" stroke-width="6" stroke-linejoin="round"/>
+    <!-- 스티커 -->
+    <circle cx="220" cy="400" r="58" fill="#FFFDF9" stroke="#3A2A20" stroke-width="5"/>
+    <text x="220" y="412" text-anchor="middle" font-family="Gowun Batang" font-size="34" font-weight="700" fill="#3A2A20">감사</text>
+  </svg>
+  <div class="next"><svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="foot" style="color:var(--brown)"><span>@dajeong.cafe</span><span>1 / 7</span></div>
+</section>
+
+<!-- 2. 구성 -->
+<section class="s" id="s2">
+  <div class="pad">
+    <span class="tag">세트 구성</span>
+    <h2 style="margin-top:36px">드립백 세트<br><span class="em">4가지</span> 한눈에</h2>
+    <div style="margin-top:44px;display:flex;flex-direction:column;gap:18px">
+      <div class="card" style="display:flex;gap:30px;align-items:center;padding:26px 36px">
+        <div style="font-size:30px;font-weight:900;color:#fff;background:var(--accent);border-radius:20px;width:150px;text-align:center;padding:14px 0;flex:none">여러 맛</div>
+        <div><div style="font-size:40px;font-weight:900">드립커피 4종 8개입</div><div style="font-size:32px;color:var(--muted);margin-top:4px">맛을 조금씩 골고루</div></div>
+      </div>
+      <div class="card" style="display:flex;gap:30px;align-items:center;padding:26px 36px">
+        <div style="font-size:30px;font-weight:900;color:#fff;background:var(--accent);border-radius:20px;width:150px;text-align:center;padding:14px 0;flex:none">여러 맛</div>
+        <div><div style="font-size:40px;font-weight:900">드립백 6종 버라이어티팩</div><div style="font-size:32px;color:var(--muted);margin-top:4px">여럿이 나눠 마실 때</div></div>
+      </div>
+      <div class="card" style="display:flex;gap:30px;align-items:center;padding:26px 36px">
+        <div style="font-size:30px;font-weight:900;color:var(--bean);background:var(--kraft);border-radius:20px;width:150px;text-align:center;padding:14px 0;flex:none">한 가지</div>
+        <div><div style="font-size:40px;font-weight:900">에디오피아 예가체프 8개입</div><div style="font-size:32px;color:var(--muted);margin-top:4px">한 가지 원두를 제대로</div></div>
+      </div>
+      <div class="card" style="display:flex;gap:30px;align-items:center;padding:26px 36px">
+        <div style="font-size:30px;font-weight:900;color:#fff;background:var(--bean);border-radius:20px;width:150px;text-align:center;padding:14px 0;flex:none">디카페인</div>
+        <div><div style="font-size:40px;font-weight:900">디카페인 2종류 8개입</div><div style="font-size:32px;color:var(--muted);margin-top:4px">과테말라 안티구아 · 콜롬비아 수프리모</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="flow"></div>
+  <div class="next"><svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="foot"><span>@dajeong.cafe</span><span>2 / 7</span></div>
+</section>
+
+<!-- 3. 포장 -->
+<section class="s" id="s3">
+  <div class="pad">
+    <span class="tag">포장 · 스티커</span>
+    <h2 style="margin-top:36px">상자를 여는 순간<br><span class="em">첫인상</span>까지</h2>
+    <div style="display:flex;gap:40px;align-items:center;margin-top:80px">
+      <svg width="340" height="340" viewBox="0 0 300 300" style="flex:none">
+        <rect x="20" y="70" width="260" height="200" rx="16" fill="#E2CBA8" stroke="#3A2A20" stroke-width="6"/>
+        <rect x="128" y="70" width="44" height="200" fill="#C2603A" stroke="#3A2A20" stroke-width="6"/>
+        <path d="M150 70 q-70 -60 -86 -8 q24 24 86 8 z M150 70 q70 -60 86 -8 q-24 24 -86 8 z" fill="#C2603A" stroke="#3A2A20" stroke-width="6" stroke-linejoin="round"/>
+        <circle cx="150" cy="185" r="66" fill="#FFFDF9" stroke="#3A2A20" stroke-width="5"/>
+        <text x="150" y="176" text-anchor="middle" font-family="Gowun Batang" font-size="27" font-weight="700" fill="#3A2A20">원하시는</text>
+        <text x="150" y="212" text-anchor="middle" font-family="Gowun Batang" font-size="27" font-weight="700" fill="#C2603A">문구로</text>
+      </svg>
+      <div>
+        <div style="font-size:44px;font-weight:900;line-height:1.35">답례 스티커를<br>만들어 붙여드려요</div>
+        <div style="font-size:34px;color:var(--muted);margin-top:16px;line-height:1.5">원하시는 문구만<br>알려주세요</div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:64px;padding:44px 50px">
+      <p class="q" style="font-size:42px">“일단 이뻐요~ 지인과 함께먹었는데 어디서구매했냐해서 알려주었어요~”</p>
+      <p class="who">손님 후기</p>
+    </div>
+  </div>
+  <div class="flow"></div>
+  <div class="next"><svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="foot"><span>@dajeong.cafe</span><span>3 / 7</span></div>
+</section>
+
+<!-- 4. 후기 -->
+<section class="s" id="s4" style="background:var(--kraft)">
+  <div class="pad" style="--qs:35px">
+    <span class="tag" style="background:var(--cream)">받은 분들 반응</span>
+    <h2 style="margin-top:30px;font-size:68px">마셔보신 손님들<br>이렇게 남기셨어요</h2>
+    <div style="margin-top:40px;display:flex;flex-direction:column;gap:20px">
+      <div class="card"><p class="q">“맛도 다양하게 좋구 포장도 꼼꼼하니 이뻐서 다들 받고 좋아하시네요.”</p><p class="who">드립백 6종 버라이어티팩</p></div>
+      <div class="card"><p class="q">“딱 적당한 강도로 입안에서 퍼져 나가서 참 좋았습니다.”</p><p class="who">디카페인 융드립백</p></div>
+      <div class="card"><p class="q">“저녁에 차한잔하기 좋아요. 선물하기도 좋구요.”</p><p class="who">드립커피 4종 8개입</p></div>
+    </div>
+  </div>
+  <div class="next"><svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="foot" style="color:var(--brown)"><span>@dajeong.cafe</span><span>4 / 7</span></div>
+</section>
+
+<!-- 5. 수량 · 일정 -->
+<section class="s" id="s5">
+  <div class="pad">
+    <span class="tag">수량 · 받는 날짜</span>
+    <h2 style="margin-top:36px">몇 분께, <span class="em">언제</span><br>받으실지 알려주세요</h2>
+    <div style="margin-top:56px;display:flex;flex-direction:column;gap:26px">
+      <div class="card" style="display:flex;gap:30px;align-items:flex-start">
+        <div style="font-size:50px;font-weight:900;color:var(--accent);flex:none;width:60px">1</div>
+        <div><div style="font-size:40px;font-weight:900">한 분께 한 상자</div><div style="font-size:32px;color:var(--muted);margin-top:6px;line-height:1.45">사무실 탕비실에 두고<br>나눠 마셔도 좋아요</div></div>
+      </div>
+      <div class="card" style="display:flex;gap:30px;align-items:flex-start">
+        <div style="font-size:50px;font-weight:900;color:var(--accent);flex:none;width:60px">2</div>
+        <div><div style="font-size:40px;font-weight:900">받으실 날짜에 맞춰</div><p class="q" style="font-size:34px;margin-top:8px">“배송 지정일보다 하루 일찍 받았고”</p></div>
+      </div>
+      <div class="card" style="display:flex;gap:30px;align-items:flex-start">
+        <div style="font-size:50px;font-weight:900;color:var(--accent);flex:none;width:60px">3</div>
+        <div><div style="font-size:40px;font-weight:900">추가 주문도 같은 스티커</div><div style="font-size:32px;color:var(--muted);margin-top:6px;line-height:1.45">처음 문구를 알려주시면<br>똑같이 만들어드려요</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="flow"></div>
+  <div class="next"><svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="foot"><span>@dajeong.cafe</span><span>5 / 7</span></div>
+</section>
+
+<!-- 6. 체크리스트 -->
+<section class="s" id="s6" style="background:var(--bean);color:var(--cream)">
+  <div class="pad">
+    <span class="tag" style="color:#F0B48F;border-color:#F0B48F">저장용 요약</span>
+    <h2 style="margin-top:36px">고르기 전<br><span style="color:#F0B48F">체크리스트</span></h2>
+    <div style="margin-top:60px;display:flex;flex-direction:column;gap:34px;font-size:42px;font-weight:700">
+      <div style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:50px;height:50px;border:5px solid #F0B48F;border-radius:12px;margin-top:4px"></span><div>받는 분 커피 취향<div style="font-size:32px;font-weight:400;color:#D8C6B2;margin-top:8px;line-height:1.5">여러 맛 → 4종 · 6종<br>한 가지 맛 → 단일 원두 8개입</div></div></div>
+      <div style="display:flex;gap:28px;align-items:center"><span style="flex:none;width:50px;height:50px;border:5px solid #F0B48F;border-radius:12px"></span>카페인 괜찮으신지</div>
+      <div style="display:flex;gap:28px;align-items:center"><span style="flex:none;width:50px;height:50px;border:5px solid #F0B48F;border-radius:12px"></span>몇 분께 드릴지</div>
+      <div style="display:flex;gap:28px;align-items:center"><span style="flex:none;width:50px;height:50px;border:5px solid #F0B48F;border-radius:12px"></span>받으실 날짜</div>
+    </div>
+  </div>
+  <div class="next"><svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="foot" style="color:#D8C6B2"><span>@dajeong.cafe</span><span>6 / 7</span></div>
+</section>
+
+<!-- 7. CTA -->
+<section class="s" id="s7" style="background:linear-gradient(180deg,var(--cream) 0 62%,var(--kraft) 62%)">
+  <div class="pad" style="text-align:center">
+    <svg width="200" height="200" viewBox="0 0 200 200" style="margin-top:10px">
+      <path d="M60 20 h80 a10 10 0 0 1 10 10 v150 l-50 -34 l-50 34 v-150 a10 10 0 0 1 10 -10 z" fill="#C2603A" stroke="#3A2A20" stroke-width="7" stroke-linejoin="round"/>
+    </svg>
+    <h2 style="margin-top:30px">고를 때 다시 보시게<br><span class="em">저장</span>해두세요</h2>
+    <p class="lead">물만 있으면 어디서든 내리는 한 잔,<br>따뜻한 마음으로 전해보세요</p>
+    <div class="card" style="margin-top:90px;text-align:center;padding:44px">
+      <div style="font-size:32px;color:var(--muted);font-weight:700">주문은</div>
+      <div style="font-size:52px;font-weight:900;margin-top:8px">www.다정카페.com</div>
+      <div style="font-size:32px;color:var(--brown);margin-top:12px">프로필 링크 · 문의는 언제든 편하게</div>
+    </div>
+  </div>
+  <div class="foot" style="color:var(--brown)"><span>@dajeong.cafe</span><span>7 / 7</span></div>
+</section>
+</body></html>
